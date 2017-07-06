@@ -2,7 +2,6 @@
 <head>
   <meta content="text/html; charset=ISO-8859-1"
  http-equiv="content-type">
-  Oleg Mitin's publications
   </head>
 <body>
 <div style="text-align: center; width: 1031px;"><big><big><big><span
