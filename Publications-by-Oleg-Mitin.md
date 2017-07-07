@@ -69,7 +69,7 @@ precision;<o:p></o:p></li>
   <li><span style="font-family: Symbol;"><span
  style=""><span
  style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;"></span></span></span><span
- style="font-family: &quot;Times New Roman&quot;;">H</span>Hardware
+ style="font-family: &quot;Times New Roman&quot;;"></span>Hardware
 interface and software for retrieval
 data from photometer into computer, with <span
  style="font-weight: bold;">1 millisecond</span>
@@ -87,7 +87,7 @@ school astronomy and involving students into engineering and science.<o:p></o:p>
 </ul>
 <div style="width: 972px; text-align: center;"><img
  style="width: 470px; height: 481px;"
- alt="Device to measure personal delay respomse"
+ alt="Device to measure personal response delay"
  src="https://github.com/omitindelphi/Publications/blob/master/Amateur-Counter.png?raw=true"><br>
 Device to measure personal reaction for amateur occultation training<br>
 <br>
